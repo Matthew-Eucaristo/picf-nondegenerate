@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/picf-nondegenerate). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # Non-degenerate periodic integer continued fractions of √m exist for every period length
 
 This directory addresses the Question at the end of Section 4 of
